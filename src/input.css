@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+
+.black-btn {
+  @apply cursor-pointer bg-black hover:shadow-md/50 hover:shadow-slate-800 text-white ms-2 py-2 rounded-xl  font-bold ;
+}
+@theme {
+  --breakpoint-xs: 30rem;}
